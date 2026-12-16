@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "localisation": "Paris",
+        "region": "Île-de-France",
+        "capacite": 500,
+        "consommation": 200,
+        "statut": "actif"
+    },
+    {
+        "id": 2,
+        "localisation": "Saint Raphaël",
+        "region": "Sud",
+        "capacite": 250,
+        "consommation": 110,
+        "statut": "actif"
+    },
+    {
+        "id": 3,
+        "localisation": "Lyon",
+        "region": "Auvergne-Rhône-Alpes",
+        "capacite": 400,
+        "consommation": 200,
+        "statut": "actif"
+    },
+    {
+        "id": 4,
+        "localisation": "Marseille",
+        "region": "Sud",
+        "capacite": 350,
+        "consommation": 250,
+        "statut": "actif"
+    },
+    {
+        "id": 5,
+        "localisation": "5",
+        "region": "nice",
+        "capacite": 300,
+        "consommation": 260,
+        "statut": "actif"
+    }
+]
